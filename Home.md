@@ -5,6 +5,7 @@
 Justicia Abierta : Análisis de sentencias judiciales con Inteligencia Artificial 
 ## Eje rector de impacto social 
 Justicia
+**Alineación o impacto hacia los Objetivos de Desarrollo Sostenible (ODS) de la Organización de las Naciones Unidas (ONU)**
 
 
 ## Paz, justicia e instituciones sólidas
